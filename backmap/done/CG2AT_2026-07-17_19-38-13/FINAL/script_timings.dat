@@ -1,0 +1,15 @@
+
+----------------------------------------------------------------------------------------------------
+
+                      Job                               Time         
+                      ---                               ----         
+
+Initialisation:                                 0 hours  1 min  2 sec 
+Read in CG system:                              0 hours  0 min  0 sec 
+Build protein systems:                          0 hours  0 min  1 sec 
+Build non protein system:                       0 hours  0 min  5 sec 
+Merge and minimise de novo:                     0 hours  0 min  2 sec 
+NVT on de novo:                                 0 hours  0 min 34 sec 
+Creating aligned system:                        0 hours  0 min 49 sec 
+---------------------------------------------------------------------
+Total run time:                                 0 hours  2 min 33 sec 

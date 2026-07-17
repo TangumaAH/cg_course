@@ -1,0 +1,31 @@
+
+/home/tanguma_ah/vacha_group/cg_course/backmap/done/cg2at-master/cg2at -c ../equilibrated.gro -a ../opi1.pdb 
+
+info     False          
+c        ../equilibrated.gro
+a        ['../opi1.pdb']
+d        []             
+group    None           
+loc      CG2AT_2026-07-17_19-38-13
+o        all            
+w        TIP3P          
+ff       charmm36-jul2020-updated.ff
+fg       ['martini_2-2_charmm36']
+mod      False          
+swap     None           
+v        0              
+ter      False          
+nt       False          
+ct       False          
+messy    False          
+gmx      /usr/local/gromacs/bin/gmx
+cys      7              
+silent   False          
+box      None           
+vs       False          
+sf       0.9            
+ncpus    8              
+disre    False          
+ov       0.3            
+posre    None           
+compare  None           

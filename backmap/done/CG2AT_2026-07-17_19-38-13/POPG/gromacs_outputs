@@ -1,0 +1,41 @@
+                      :-) GROMACS - gmx grompp, 2025.3 (-:
+
+Executable:   /usr/local/gromacs/bin/gmx
+Data prefix:  /usr/local/gromacs
+Working dir:  /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/POPG
+Command line:
+  gmx grompp -po md_out-POPG -f em_POPG.mdp -p topol_POPG.top -c /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/POPG/POPG_all.pdb -o /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/POPG/MIN/POPG_merged_min -maxwarn 1
+
+
+WARNING 1 [file ffbonded.itp, line 16533]:
+  Encountered a second line of parameters for dihedral type 9 for the same
+  atom types with the same parameters. Will generate as many dihedral
+  potentials for these atom types as there are parameter line entries. The
+  line is:
+  CA       CA        C      NH1     9     0.000000     0.000000     1
+
+Generating 1-4 interactions: fudge = 1
+
+NOTE 1 [file topol_POPG.top, line 11]:
+  System has non-zero total charge: -128.000000
+  Total charge should normally be an integer. See
+  https://manual.gromacs.org/current/user-guide/floating-point.html
+  for discussion on how close it should be to an integer.
+
+
+
+Number of degrees of freedom in T-Coupling group rest is 48765.00
+The integrator does not provide a ensemble temperature, there is no system ensemble temperature
+
+NOTE 2 [file em_POPG.mdp]:
+  You are using a plain Coulomb cut-off, which might produce artifacts.
+  You might want to consider using PME electrostatics.
+
+
+
+There were 2 NOTEs
+
+There was 1 WARNING
+
+GROMACS reminds you: "You're like them scientists on TV explaining black holes. More you talk, less I get" (Jess Walter)
+

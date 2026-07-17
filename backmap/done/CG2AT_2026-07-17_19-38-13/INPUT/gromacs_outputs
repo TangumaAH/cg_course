@@ -1,0 +1,22 @@
+                     :-) GROMACS - gmx editconf, 2025.3 (-:
+
+Executable:   /usr/local/gromacs/bin/gmx
+Data prefix:  /usr/local/gromacs
+Working dir:  /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/INPUT
+Command line:
+  gmx editconf -f opi1.pdb -resnr 0 -o /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/INPUT/AT_INPUT_0.pdb
+
+
+GROMACS reminds you: "To dissimulate is to feign not to have what one has. To simulate is to feign to have what one hasn't." (Jean Baudrillard)
+
+                     :-) GROMACS - gmx editconf, 2025.3 (-:
+
+Executable:   /usr/local/gromacs/bin/gmx
+Data prefix:  /usr/local/gromacs
+Working dir:  /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/INPUT
+Command line:
+  gmx editconf -f equilibrated.gro -resnr 0 -c -o /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/INPUT/CG_INPUT.pdb
+
+
+GROMACS reminds you: "To dissimulate is to feign not to have what one has. To simulate is to feign to have what one hasn't." (Jean Baudrillard)
+

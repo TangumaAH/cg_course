@@ -1,0 +1,11 @@
+; Include forcefield parameters
+#include "/home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/FINAL/charmm36-jul2020-updated.ff/forcefield.itp"
+#include "/home/tanguma_ah/vacha_group/cg_course/backmap/done/cg2at-master/database/fragments/martini_2-2_charmm36/non_protein/POPG/POPG.itp"
+
+[ system ]
+; Name
+Something clever....
+
+[ molecules ]
+; Compound        #mols
+POPG    128

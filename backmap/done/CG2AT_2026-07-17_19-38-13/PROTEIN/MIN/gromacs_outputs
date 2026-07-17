@@ -1,0 +1,153 @@
+                      :-) GROMACS - gmx mdrun, 2025.3 (-:
+
+Executable:   /usr/local/gromacs/bin/gmx
+Data prefix:  /usr/local/gromacs
+Working dir:  /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/PROTEIN/MIN
+Command line:
+  gmx mdrun -v -deffnm PROTEIN_de_novo_0 -c PROTEIN_de_novo_0.pdb
+
+Reading file PROTEIN_de_novo_0.tpr, VERSION 2025.3 (single precision)
+Using 1 MPI thread
+Using 16 OpenMP threads 
+
+
+Steepest Descents:
+   Tolerance (Fmax)   =  7.50000e+02
+   Number of steps    =        20000
+Step=    0, Dmax= 1.0e-03 nm, Epot=  1.05748e+09 Fmax= 1.16355e+11, atom= 9
+Step=    1, Dmax= 1.0e-03 nm, Epot=  8.08734e+08 Fmax= 6.40028e+10, atom= 9
+Step=    2, Dmax= 1.2e-03 nm, Epot=  5.88905e+08 Fmax= 3.22959e+10, atom= 9
+Step=    3, Dmax= 1.4e-03 nm, Epot=  3.87977e+08 Fmax= 1.48635e+10, atom= 9
+Step=    4, Dmax= 1.7e-03 nm, Epot=  2.20714e+08 Fmax= 7.16410e+09, atom= 317
+Step=    5, Dmax= 2.1e-03 nm, Epot=  1.18691e+08 Fmax= 3.15672e+09, atom= 317
+Step=    6, Dmax= 2.5e-03 nm, Epot=  5.89568e+07 Fmax= 1.26065e+09, atom= 317
+Step=    7, Dmax= 3.0e-03 nm, Epot=  2.66515e+07 Fmax= 4.55816e+08, atom= 317
+Step=    8, Dmax= 3.6e-03 nm, Epot=  1.09961e+07 Fmax= 1.51188e+08, atom= 67
+Step=    9, Dmax= 4.3e-03 nm, Epot=  4.36517e+06 Fmax= 4.63277e+07, atom= 317
+Step=   10, Dmax= 5.2e-03 nm, Epot=  1.77014e+06 Fmax= 1.49693e+07, atom= 19
+Step=   11, Dmax= 6.2e-03 nm, Epot=  8.02446e+05 Fmax= 4.77489e+06, atom= 9
+Step=   12, Dmax= 7.4e-03 nm, Epot=  3.82248e+05 Fmax= 1.57892e+06, atom= 196
+Step=   13, Dmax= 8.9e-03 nm, Epot=  2.12625e+05 Fmax= 6.10114e+05, atom= 247
+Step=   14, Dmax= 1.1e-02 nm, Epot=  1.33554e+05 Fmax= 2.36310e+05, atom= 247
+Step=   15, Dmax= 1.3e-02 nm, Epot=  8.79895e+04 Fmax= 9.27919e+04, atom= 238
+Step=   16, Dmax= 1.5e-02 nm, Epot=  6.32649e+04 Fmax= 3.23183e+04, atom= 371
+Step=   17, Dmax= 1.8e-02 nm, Epot=  4.30554e+04 Fmax= 2.05263e+04, atom= 19
+Step=   18, Dmax= 2.2e-02 nm, Epot=  3.25206e+04 Fmax= 9.98724e+04, atom= 246
+Step=   19, Dmax= 2.7e-02 nm, Epot=  3.04856e+04 Fmax= 3.08162e+04, atom= 246
+Step=   20, Dmax= 3.2e-02 nm, Epot=  2.65718e+04 Fmax= 1.36747e+05, atom= 246
+Step=   21, Dmax= 3.8e-02 nm, Epot=  2.50504e+04 Fmax= 2.98862e+04, atom= 246
+Step=   22, Dmax= 4.6e-02 nm, Epot=  2.28410e+04 Fmax= 2.09064e+05, atom= 245
+Step=   23, Dmax= 5.5e-02 nm, Epot=  2.11047e+04 Fmax= 3.93023e+04, atom= 245
+Step=   24, Dmax= 6.6e-02 nm, Epot=  1.65130e+04 Fmax= 3.49394e+04, atom= 246
+Step=   25, Dmax= 7.9e-02 nm, Epot=  1.45394e+05 Fmax= 1.59382e+07, atom= 246Step=   26, Dmax= 4.0e-02 nm, Epot=  1.53199e+04 Fmax= 9.70974e+04, atom= 246
+Step=   27, Dmax= 4.8e-02 nm, Epot=  1.43206e+04 Fmax= 2.89566e+04, atom= 238
+Step=   28, Dmax= 5.7e-02 nm, Epot=  1.15636e+04 Fmax= 1.54361e+04, atom= 238
+Step=   29, Dmax= 6.9e-02 nm, Epot=  1.04036e+04 Fmax= 3.88460e+04, atom= 238
+Step=   30, Dmax= 8.2e-02 nm, Epot=  8.31580e+03 Fmax= 1.77737e+04, atom= 241
+Step=   31, Dmax= 9.9e-02 nm, Epot=  1.32048e+04 Fmax= 4.10822e+04, atom= 241Step=   32, Dmax= 4.9e-02 nm, Epot=  7.93333e+03 Fmax= 2.37858e+04, atom= 241
+Step=   33, Dmax= 5.9e-02 nm, Epot=  7.77298e+03 Fmax= 2.30802e+04, atom= 247
+Step=   34, Dmax= 7.1e-02 nm, Epot=  1.12459e+04 Fmax= 3.28061e+04, atom= 241Step=   35, Dmax= 3.6e-02 nm, Epot=  6.39109e+03 Fmax= 9.50694e+03, atom= 247
+Step=   36, Dmax= 4.3e-02 nm, Epot=  1.40202e+04 Fmax= 4.40863e+04, atom= 359Step=   37, Dmax= 2.1e-02 nm, Epot=  6.89857e+03 Fmax= 1.76681e+04, atom= 359Step=   38, Dmax= 1.1e-02 nm, Epot=  5.82685e+03 Fmax= 4.41663e+03, atom= 359
+Step=   39, Dmax= 1.3e-02 nm, Epot=  5.94659e+03 Fmax= 1.35171e+04, atom= 359Step=   40, Dmax= 6.4e-03 nm, Epot=  5.58376e+03 Fmax= 4.52111e+03, atom= 359
+Step=   41, Dmax= 7.7e-03 nm, Epot=  5.38173e+03 Fmax= 5.46980e+03, atom= 359
+Step=   42, Dmax= 9.2e-03 nm, Epot=  5.23374e+03 Fmax= 7.35590e+03, atom= 359
+Step=   43, Dmax= 1.1e-02 nm, Epot=  5.06576e+03 Fmax= 7.21275e+03, atom= 359
+Step=   44, Dmax= 1.3e-02 nm, Epot=  5.12018e+03 Fmax= 1.11634e+04, atom= 359Step=   45, Dmax= 6.6e-03 nm, Epot=  4.76340e+03 Fmax= 2.10500e+03, atom= 6
+Step=   46, Dmax= 8.0e-03 nm, Epot=  4.57820e+03 Fmax= 7.22492e+03, atom= 133
+Step=   47, Dmax= 9.6e-03 nm, Epot=  4.38017e+03 Fmax= 5.86717e+03, atom= 359
+Step=   48, Dmax= 1.1e-02 nm, Epot=  4.46200e+03 Fmax= 9.84655e+03, atom= 328Step=   49, Dmax= 5.7e-03 nm, Epot=  4.17286e+03 Fmax= 2.03071e+03, atom= 133
+Step=   50, Dmax= 6.9e-03 nm, Epot=  4.08832e+03 Fmax= 6.99030e+03, atom= 328
+Step=   51, Dmax= 8.3e-03 nm, Epot=  3.88300e+03 Fmax= 4.27728e+03, atom= 328
+Step=   52, Dmax= 9.9e-03 nm, Epot=  3.99076e+03 Fmax= 9.14250e+03, atom= 328Step=   53, Dmax= 5.0e-03 nm, Epot=  3.75870e+03 Fmax= 2.46728e+03, atom= 328
+Step=   54, Dmax= 6.0e-03 nm, Epot=  3.70742e+03 Fmax= 5.69828e+03, atom= 328
+Step=   55, Dmax= 7.1e-03 nm, Epot=  3.57324e+03 Fmax= 3.99445e+03, atom= 328
+Step=   56, Dmax= 8.6e-03 nm, Epot=  3.61822e+03 Fmax= 7.74926e+03, atom= 328Step=   57, Dmax= 4.3e-03 nm, Epot=  3.46617e+03 Fmax= 1.90653e+03, atom= 133
+Step=   58, Dmax= 5.1e-03 nm, Epot=  3.40297e+03 Fmax= 4.83789e+03, atom= 328
+Step=   59, Dmax= 6.2e-03 nm, Epot=  3.29936e+03 Fmax= 3.65475e+03, atom= 133
+Step=   60, Dmax= 7.4e-03 nm, Epot=  3.30756e+03 Fmax= 6.20645e+03, atom= 133Step=   61, Dmax= 3.7e-03 nm, Epot=  3.21028e+03 Fmax= 1.57201e+03, atom= 271
+Step=   62, Dmax= 4.4e-03 nm, Epot=  3.13415e+03 Fmax= 3.98168e+03, atom= 133
+Step=   63, Dmax= 5.3e-03 nm, Epot=  3.06058e+03 Fmax= 3.24430e+03, atom= 123
+Step=   64, Dmax= 6.4e-03 nm, Epot=  3.05265e+03 Fmax= 5.54596e+03, atom= 133
+Step=   65, Dmax= 7.7e-03 nm, Epot=  2.97730e+03 Fmax= 4.87260e+03, atom= 123
+Step=   66, Dmax= 9.2e-03 nm, Epot=  3.03369e+03 Fmax= 7.75391e+03, atom= 133Step=   67, Dmax= 4.6e-03 nm, Epot=  2.86555e+03 Fmax= 1.46749e+03, atom= 133
+Step=   68, Dmax= 5.5e-03 nm, Epot=  2.84682e+03 Fmax= 6.08107e+03, atom= 123
+Step=   69, Dmax= 6.6e-03 nm, Epot=  2.72182e+03 Fmax= 2.85625e+03, atom= 133
+Step=   70, Dmax= 8.0e-03 nm, Epot=  2.82615e+03 Fmax= 8.51385e+03, atom= 123Step=   71, Dmax= 4.0e-03 nm, Epot=  2.67355e+03 Fmax= 2.82277e+03, atom= 123
+Step=   72, Dmax= 4.8e-03 nm, Epot=  2.63904e+03 Fmax= 3.38496e+03, atom= 123
+Step=   73, Dmax= 5.7e-03 nm, Epot=  2.61775e+03 Fmax= 4.78445e+03, atom= 123
+Step=   74, Dmax= 6.9e-03 nm, Epot=  2.57305e+03 Fmax= 4.34513e+03, atom= 123
+Step=   75, Dmax= 8.3e-03 nm, Epot=  2.61354e+03 Fmax= 7.32307e+03, atom= 123Step=   76, Dmax= 4.1e-03 nm, Epot=  2.49344e+03 Fmax= 1.46964e+03, atom= 123
+Step=   77, Dmax= 5.0e-03 nm, Epot=  2.46863e+03 Fmax= 4.64719e+03, atom= 123
+Step=   78, Dmax= 5.9e-03 nm, Epot=  2.40820e+03 Fmax= 3.71506e+03, atom= 123
+Step=   79, Dmax= 7.1e-03 nm, Epot=  2.42233e+03 Fmax= 5.64055e+03, atom= 123Step=   80, Dmax= 3.6e-03 nm, Epot=  2.35277e+03 Fmax= 1.03884e+03, atom= 133
+Step=   81, Dmax= 4.3e-03 nm, Epot=  2.33010e+03 Fmax= 5.34700e+03, atom= 123
+Step=   82, Dmax= 5.1e-03 nm, Epot=  2.24364e+03 Fmax= 1.48346e+03, atom= 123
+Step=   83, Dmax= 6.2e-03 nm, Epot=  2.30229e+03 Fmax= 7.72285e+03, atom= 123Step=   84, Dmax= 3.1e-03 nm, Epot=  2.21730e+03 Fmax= 3.09891e+03, atom= 123
+Step=   85, Dmax= 3.7e-03 nm, Epot=  2.17964e+03 Fmax= 1.73221e+03, atom= 123
+Step=   86, Dmax= 4.4e-03 nm, Epot=  2.17697e+03 Fmax= 4.76946e+03, atom= 123
+Step=   87, Dmax= 5.3e-03 nm, Epot=  2.11571e+03 Fmax= 2.30412e+03, atom= 123
+Step=   88, Dmax= 6.4e-03 nm, Epot=  2.16606e+03 Fmax= 6.90347e+03, atom= 123Step=   89, Dmax= 3.2e-03 nm, Epot=  2.08745e+03 Fmax= 2.29866e+03, atom= 123
+Step=   90, Dmax= 3.8e-03 nm, Epot=  2.06527e+03 Fmax= 2.64912e+03, atom= 123
+Step=   91, Dmax= 4.6e-03 nm, Epot=  2.05191e+03 Fmax= 3.90399e+03, atom= 123
+Step=   92, Dmax= 5.5e-03 nm, Epot=  2.02312e+03 Fmax= 3.39037e+03, atom= 123
+Step=   93, Dmax= 6.6e-03 nm, Epot=  2.04472e+03 Fmax= 5.97317e+03, atom= 123Step=   94, Dmax= 3.3e-03 nm, Epot=  1.97998e+03 Fmax= 1.28511e+03, atom= 123
+Step=   95, Dmax= 4.0e-03 nm, Epot=  1.96157e+03 Fmax= 3.62309e+03, atom= 123
+Step=   96, Dmax= 4.8e-03 nm, Epot=  1.92851e+03 Fmax= 3.06887e+03, atom= 123
+Step=   97, Dmax= 5.7e-03 nm, Epot=  1.92994e+03 Fmax= 4.43405e+03, atom= 123Step=   98, Dmax= 2.9e-03 nm, Epot=  1.89424e+03 Fmax= 7.04192e+02, atom= 252
+
+writing lowest energy coordinates.
+
+Steepest Descents converged to Fmax < 750 in 99 steps
+Potential Energy  =  1.8942446e+03
+Maximum force     =  7.0419177e+02 on atom 252
+Norm of force     =  2.2771259e+02
+
+GROMACS reminds you: "To dissimulate is to feign not to have what one has. To simulate is to feign to have what one hasn't." (Jean Baudrillard)
+
+                      :-) GROMACS - gmx mdrun, 2025.3 (-:
+
+Executable:   /usr/local/gromacs/bin/gmx
+Data prefix:  /usr/local/gromacs
+Working dir:  /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/PROTEIN/MIN
+Command line:
+  gmx mdrun -v -deffnm PROTEIN_aligned_0 -c PROTEIN_aligned_0.pdb
+
+Reading file PROTEIN_aligned_0.tpr, VERSION 2025.3 (single precision)
+Using 1 MPI thread
+Using 16 OpenMP threads 
+
+
+Steepest Descents:
+   Tolerance (Fmax)   =  7.50000e+02
+   Number of steps    =        20000
+Step=    0, Dmax= 1.0e-03 nm, Epot=  5.10096e+03 Fmax= 1.01109e+04, atom= 61
+Step=    1, Dmax= 1.0e-03 nm, Epot=  4.53770e+03 Fmax= 9.02544e+03, atom= 61
+Step=    2, Dmax= 1.2e-03 nm, Epot=  3.90290e+03 Fmax= 7.84627e+03, atom= 62
+Step=    3, Dmax= 1.4e-03 nm, Epot=  3.20970e+03 Fmax= 6.79562e+03, atom= 62
+Step=    4, Dmax= 1.7e-03 nm, Epot=  2.50780e+03 Fmax= 5.58408e+03, atom= 62
+Step=    5, Dmax= 2.1e-03 nm, Epot=  1.83291e+03 Fmax= 4.21931e+03, atom= 62
+Step=    6, Dmax= 2.5e-03 nm, Epot=  1.22409e+03 Fmax= 3.06020e+03, atom= 371
+Step=    7, Dmax= 3.0e-03 nm, Epot=  7.38508e+02 Fmax= 2.20507e+03, atom= 371
+Step=    8, Dmax= 3.6e-03 nm, Epot=  3.65563e+02 Fmax= 1.59377e+03, atom= 360
+Step=    9, Dmax= 4.3e-03 nm, Epot=  8.80137e+01 Fmax= 1.23377e+03, atom= 360
+Step=   10, Dmax= 5.2e-03 nm, Epot= -7.00249e+01 Fmax= 1.10547e+03, atom= 343
+Step=   11, Dmax= 6.2e-03 nm, Epot=  1.35688e+02 Fmax= 5.97741e+03, atom= 155Step=   12, Dmax= 3.1e-03 nm, Epot= -7.83188e+01 Fmax= 2.49890e+03, atom= 155
+Step=   13, Dmax= 3.7e-03 nm, Epot= -1.07201e+02 Fmax= 2.47789e+03, atom= 40
+Step=   14, Dmax= 4.5e-03 nm, Epot= -8.69023e+01 Fmax= 3.25806e+03, atom= 40Step=   15, Dmax= 2.2e-03 nm, Epot= -1.67517e+02 Fmax= 8.44167e+02, atom= 343
+Step=   16, Dmax= 2.7e-03 nm, Epot= -1.90041e+02 Fmax= 1.64874e+03, atom= 40
+Step=   17, Dmax= 3.2e-03 nm, Epot= -1.81971e+02 Fmax= 2.43308e+03, atom= 40Step=   18, Dmax= 1.6e-03 nm, Epot= -2.17113e+02 Fmax= 7.51753e+02, atom= 343
+Step=   19, Dmax= 1.9e-03 nm, Epot= -2.33900e+02 Fmax= 1.24680e+03, atom= 40
+Step=   20, Dmax= 2.3e-03 nm, Epot= -2.38984e+02 Fmax= 1.66226e+03, atom= 40
+Step=   21, Dmax= 2.8e-03 nm, Epot= -2.42435e+02 Fmax= 2.19150e+03, atom= 40
+Step=   22, Dmax= 3.3e-03 nm, Epot= -2.52051e+02 Fmax= 2.12527e+03, atom= 40
+Step=   23, Dmax= 4.0e-03 nm, Epot= -2.28350e+02 Fmax= 3.36408e+03, atom= 40Step=   24, Dmax= 2.0e-03 nm, Epot= -2.85418e+02 Fmax= 6.17168e+02, atom= 40
+
+writing lowest energy coordinates.
+
+Steepest Descents converged to Fmax < 750 in 25 steps
+Potential Energy  = -2.8541797e+02
+Maximum force     =  6.1716785e+02 on atom 40
+Norm of force     =  1.7154829e+02
+
+GROMACS reminds you: "And It Goes a Little Something Like This" (Tag Team)
+

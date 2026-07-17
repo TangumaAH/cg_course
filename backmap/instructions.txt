@@ -1,0 +1,28 @@
+# Add gromacs
+
+metamodule add gromacs/2025.4-cpu
+
+
+
+# Download cg2at
+
+https://github.com/owenvickery/cg2at/
+
+unzip cg2at-master.zip
+
+
+
+# check cg2at options
+
+./cg2at-master/cg2at -h
+
+
+
+# backmap from martini_2-2_charmm36 to charmm36-jul2020-updated
+
+./cg2at-master/cg2at -c ../equilibrated.gro -a ../opi1.pdb
+
+
+
+# Check directories
+

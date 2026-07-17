@@ -1,0 +1,233 @@
+                      :-) GROMACS - gmx grompp, 2025.3 (-:
+
+Executable:   /usr/local/gromacs/bin/gmx
+Data prefix:  /usr/local/gromacs
+Working dir:  /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/MERGED
+Command line:
+  gmx grompp -po md_out-merged_cg2at -f em_merged_cg2at.mdp -p topol_final.top -r merged_cg2at_de_novo.pdb -c merged_cg2at_de_novo.pdb -o MIN/merged_cg2at_de_novo_minimised -maxwarn 1
+
+
+WARNING 1 [file ffbonded.itp, line 16533]:
+  Encountered a second line of parameters for dihedral type 9 for the same
+  atom types with the same parameters. Will generate as many dihedral
+  potentials for these atom types as there are parameter line entries. The
+  line is:
+  CA       CA        C      NH1     9     0.000000     0.000000     1
+
+Generating 1-4 interactions: fudge = 1
+
+NOTE 1 [file topol_final.top, line 15]:
+  System has non-zero total charge: -124.000000
+  Total charge should normally be an integer. See
+  https://manual.gromacs.org/current/user-guide/floating-point.html
+  for discussion on how close it should be to an integer.
+
+
+
+Number of degrees of freedom in T-Coupling group rest is 101337.00
+The integrator does not provide a ensemble temperature, there is no system ensemble temperature
+
+NOTE 2 [file em_merged_cg2at.mdp]:
+  You are using a plain Coulomb cut-off, which might produce artifacts.
+  You might want to consider using PME electrostatics.
+
+
+
+There were 2 NOTEs
+
+There was 1 WARNING
+
+GROMACS reminds you: "Inventions have long since reached their limit, and I see no hope for further development." (Julius Sextus Frontinus, 1st century A.D.)
+
+                      :-) GROMACS - gmx grompp, 2025.3 (-:
+
+Executable:   /usr/local/gromacs/bin/gmx
+Data prefix:  /usr/local/gromacs
+Working dir:  /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/MERGED
+Command line:
+  gmx grompp -po md_out-merged_cg2at_nvt -f nvt.mdp -p topol_final.top -r /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/MERGED/checked_ringed_lipid_de_novo.pdb -c /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/MERGED/checked_ringed_lipid_de_novo.pdb -o NVT/merged_cg2at_de_novo_nvt -maxwarn 2
+
+
+WARNING 1 [file ffbonded.itp, line 16533]:
+  Encountered a second line of parameters for dihedral type 9 for the same
+  atom types with the same parameters. Will generate as many dihedral
+  potentials for these atom types as there are parameter line entries. The
+  line is:
+  CA       CA        C      NH1     9     0.000000     0.000000     1
+
+Generating 1-4 interactions: fudge = 1
+
+NOTE 1 [file topol_final.top, line 15]:
+  System has non-zero total charge: -124.000000
+  Total charge should normally be an integer. See
+  https://manual.gromacs.org/current/user-guide/floating-point.html
+  for discussion on how close it should be to an integer.
+
+
+
+
+WARNING 2 [file topol_final.top, line 15]:
+  You are using Ewald electrostatics in a system with net charge. This can
+  lead to severe artifacts, such as ions moving into regions with low
+  dielectric, due to the uniform background charge. We suggest to
+  neutralize your system with counter ions, possibly in combination with a
+  physiological salt concentration.
+
+Number of degrees of freedom in T-Coupling group System is 80918.00
+
+NOTE 2 [file nvt.mdp]:
+  Removing center of mass motion in the presence of position restraints
+  might cause artifacts. When you are using position restraints to
+  equilibrate a macro-molecule, the artifacts are usually negligible.
+
+
+There were 2 NOTEs
+
+There were 2 WARNINGs
+
+GROMACS reminds you: "Drugs are Bad, mmokay" (South Park)
+
+                      :-) GROMACS - gmx grompp, 2025.3 (-:
+
+Executable:   /usr/local/gromacs/bin/gmx
+Data prefix:  /usr/local/gromacs
+Working dir:  /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/MERGED
+Command line:
+  gmx grompp -po md_out-merged_cg2at_steer_low -f low_posres-nvt.mdp -p topol_final.top -r merged_cg2at_aligned.pdb -c /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/MERGED/checked_ringed_lipid_de_novo.pdb -o STEER/merged_cg2at_aligned_steer_low -maxwarn 2
+
+
+WARNING 1 [file ffbonded.itp, line 16533]:
+  Encountered a second line of parameters for dihedral type 9 for the same
+  atom types with the same parameters. Will generate as many dihedral
+  potentials for these atom types as there are parameter line entries. The
+  line is:
+  CA       CA        C      NH1     9     0.000000     0.000000     1
+
+Generating 1-4 interactions: fudge = 1
+
+NOTE 1 [file topol_final.top, line 15]:
+  System has non-zero total charge: -124.000000
+  Total charge should normally be an integer. See
+  https://manual.gromacs.org/current/user-guide/floating-point.html
+  for discussion on how close it should be to an integer.
+
+
+
+
+WARNING 2 [file topol_final.top, line 15]:
+  You are using Ewald electrostatics in a system with net charge. This can
+  lead to severe artifacts, such as ions moving into regions with low
+  dielectric, due to the uniform background charge. We suggest to
+  neutralize your system with counter ions, possibly in combination with a
+  physiological salt concentration.
+
+Number of degrees of freedom in T-Coupling group System is 80918.00
+
+NOTE 2 [file low_posres-nvt.mdp]:
+  Removing center of mass motion in the presence of position restraints
+  might cause artifacts. When you are using position restraints to
+  equilibrate a macro-molecule, the artifacts are usually negligible.
+
+
+There were 2 NOTEs
+
+There were 2 WARNINGs
+
+GROMACS reminds you: "We are perhaps not far removed from the time when we shall be able to submit the bulk of chemical phenomena to calculation." (Joseph Gay-Lussac, 1808)
+
+                      :-) GROMACS - gmx grompp, 2025.3 (-:
+
+Executable:   /usr/local/gromacs/bin/gmx
+Data prefix:  /usr/local/gromacs
+Working dir:  /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/MERGED
+Command line:
+  gmx grompp -po md_out-merged_cg2at_steer_high -f high_posres-nvt.mdp -p topol_final.top -r merged_cg2at_aligned.pdb -c /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/MERGED/STEER/merged_cg2at_aligned_steer_low.pdb -o STEER/merged_cg2at_aligned_steer_high -maxwarn 2
+
+
+WARNING 1 [file ffbonded.itp, line 16533]:
+  Encountered a second line of parameters for dihedral type 9 for the same
+  atom types with the same parameters. Will generate as many dihedral
+  potentials for these atom types as there are parameter line entries. The
+  line is:
+  CA       CA        C      NH1     9     0.000000     0.000000     1
+
+Generating 1-4 interactions: fudge = 1
+
+NOTE 1 [file topol_final.top, line 15]:
+  System has non-zero total charge: -124.000000
+  Total charge should normally be an integer. See
+  https://manual.gromacs.org/current/user-guide/floating-point.html
+  for discussion on how close it should be to an integer.
+
+
+
+
+WARNING 2 [file topol_final.top, line 15]:
+  You are using Ewald electrostatics in a system with net charge. This can
+  lead to severe artifacts, such as ions moving into regions with low
+  dielectric, due to the uniform background charge. We suggest to
+  neutralize your system with counter ions, possibly in combination with a
+  physiological salt concentration.
+
+Number of degrees of freedom in T-Coupling group System is 80918.00
+
+NOTE 2 [file high_posres-nvt.mdp]:
+  Removing center of mass motion in the presence of position restraints
+  might cause artifacts. When you are using position restraints to
+  equilibrate a macro-molecule, the artifacts are usually negligible.
+
+
+There were 2 NOTEs
+
+There were 2 WARNINGs
+
+GROMACS reminds you: "There's Nothing We Can't Fix, 'coz We Can Do It in the Mix" (Indeep)
+
+                      :-) GROMACS - gmx grompp, 2025.3 (-:
+
+Executable:   /usr/local/gromacs/bin/gmx
+Data prefix:  /usr/local/gromacs
+Working dir:  /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/MERGED
+Command line:
+  gmx grompp -po md_out-merged_cg2at_steer_ultra -f ultra_posres-nvt.mdp -p topol_final.top -r merged_cg2at_aligned.pdb -c /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/MERGED/STEER/merged_cg2at_aligned_steer_high.pdb -o STEER/merged_cg2at_aligned_steer_ultra -maxwarn 2
+
+
+WARNING 1 [file ffbonded.itp, line 16533]:
+  Encountered a second line of parameters for dihedral type 9 for the same
+  atom types with the same parameters. Will generate as many dihedral
+  potentials for these atom types as there are parameter line entries. The
+  line is:
+  CA       CA        C      NH1     9     0.000000     0.000000     1
+
+Generating 1-4 interactions: fudge = 1
+
+NOTE 1 [file topol_final.top, line 15]:
+  System has non-zero total charge: -124.000000
+  Total charge should normally be an integer. See
+  https://manual.gromacs.org/current/user-guide/floating-point.html
+  for discussion on how close it should be to an integer.
+
+
+
+
+WARNING 2 [file topol_final.top, line 15]:
+  You are using Ewald electrostatics in a system with net charge. This can
+  lead to severe artifacts, such as ions moving into regions with low
+  dielectric, due to the uniform background charge. We suggest to
+  neutralize your system with counter ions, possibly in combination with a
+  physiological salt concentration.
+
+Number of degrees of freedom in T-Coupling group System is 80918.00
+
+NOTE 2 [file ultra_posres-nvt.mdp]:
+  Removing center of mass motion in the presence of position restraints
+  might cause artifacts. When you are using position restraints to
+  equilibrate a macro-molecule, the artifacts are usually negligible.
+
+
+There were 2 NOTEs
+
+There were 2 WARNINGs
+
+GROMACS reminds you: "An intellectual is someone who has found something more interesting than sex." (Edgar Wallace)
+

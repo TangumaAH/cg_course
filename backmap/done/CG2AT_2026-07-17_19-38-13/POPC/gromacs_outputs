@@ -1,0 +1,32 @@
+                      :-) GROMACS - gmx grompp, 2025.3 (-:
+
+Executable:   /usr/local/gromacs/bin/gmx
+Data prefix:  /usr/local/gromacs
+Working dir:  /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/POPC
+Command line:
+  gmx grompp -po md_out-POPC -f em_POPC.mdp -p topol_POPC.top -c /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/POPC/POPC_all.pdb -o /home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/POPC/MIN/POPC_merged_min -maxwarn 1
+
+
+WARNING 1 [file ffbonded.itp, line 16533]:
+  Encountered a second line of parameters for dihedral type 9 for the same
+  atom types with the same parameters. Will generate as many dihedral
+  potentials for these atom types as there are parameter line entries. The
+  line is:
+  CA       CA        C      NH1     9     0.000000     0.000000     1
+
+Generating 1-4 interactions: fudge = 1
+Number of degrees of freedom in T-Coupling group rest is 51453.00
+The integrator does not provide a ensemble temperature, there is no system ensemble temperature
+
+NOTE 1 [file em_POPC.mdp]:
+  You are using a plain Coulomb cut-off, which might produce artifacts.
+  You might want to consider using PME electrostatics.
+
+
+
+There was 1 NOTE
+
+There was 1 WARNING
+
+GROMACS reminds you: "Here's the Way It Might End" (G. Michael)
+

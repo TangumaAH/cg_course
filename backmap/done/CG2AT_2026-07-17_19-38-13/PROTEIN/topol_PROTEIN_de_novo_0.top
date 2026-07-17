@@ -1,0 +1,12 @@
+; Include forcefield parameters
+#include "/home/tanguma_ah/vacha_group/cg_course/backmap/done/CG2AT_2026-07-17_19-38-13/FINAL/charmm36-jul2020-updated.ff/forcefield.itp"
+#include "PROTEIN_de_novo_0.itp"
+
+
+[ system ]
+; Name
+Something clever....
+
+[ molecules ]
+; Compound        #mols
+PROTEIN_0    1
