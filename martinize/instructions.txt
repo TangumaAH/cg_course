@@ -2,6 +2,8 @@
 
 metamodule add gromacs/2025.4-cpu
 
+unset PYTHONPATH
+
 # Install vermouth
 
 conda create --name summer python=3.12
@@ -20,31 +22,31 @@ martinize2 -f ../opi1.pdb -o opi1_cg.top -x opi1_cg.pdb -ss H -ff martini22 -nos
 
 # Create simulation box
 
-gmx editconf -f opi1_cg.pdb -o centered.gro -box 5 5 5 -c
+gmx_mpi editconf -f opi1_cg.pdb -o centered.gro -box 5 5 5 -c
 
 
 
 # Solvate
 
-gmx solvate -cp centered.gro -cs ../water/water.gro -o solvated.gro -p opi1_cg.top
+gmx_mpi solvate -cp centered.gro -cs ../water/water.gro -o solvated.gro -p opi1_cg.top
 
 
 
 # Add 100 antifreeze particles
 
-gmx grompp -f ../mdp/min.mdp -o antifreeze.tpr -c solvated.gro -r solvated.gro -p opi1_cg.top
+gmx_mpi grompp -f ../mdp/min.mdp -o antifreeze.tpr -c solvated.gro -r solvated.gro -p opi1_cg.top
 
-gmx genion -s antifreeze.tpr -o opi1_wf.gro -p opi1_cg.top -pname WF -np 100
+gmx_mpi genion -s antifreeze.tpr -o opi1_wf.gro -p opi1_cg.top -pname WF -np 100
 
 
 
 # Minimization
 
-gmx grompp  -f ../mdp/min.mdp -o min.tpr -c opi1_wf.gro -r opi1_wf.gro -p opi1_cg.top
+gmx_mpi grompp  -f ../mdp/min.mdp -o min.tpr -c opi1_wf.gro -r opi1_wf.gro -p opi1_cg.top
 
-gmx mdrun -s min.tpr -deffnm min -v
+gmx_mpi mdrun -s min.tpr -deffnm min -v
 
-gmx energy -f min.edr -o E_min.xvg
+gmx_mpi energy -f min.edr -o E_min.xvg
 
 xmgrace E_min.xvg
 
@@ -52,11 +54,11 @@ xmgrace E_min.xvg
 
 # Equilibration: we are generating velocities (warning)
 
-gmx grompp -f ../mdp/eq.mdp -o eq.tpr -c min.gro -r min.gro -p opi1_cg.top -maxwarn 1
+gmx_mpi grompp -f ../mdp/eq.mdp -o eq.tpr -c min.gro -r min.gro -p opi1_cg.top -maxwarn 1
 
-gmx mdrun -s eq.tpr -deffnm eq -v
+gmx_mpi mdrun -s eq.tpr -deffnm eq -v
 
-gmx energy -f eq.edr -o pressure.xvg
+gmx_mpi energy -f eq.edr -o pressure.xvg
 
 xmgrace pressure.xvg
 
