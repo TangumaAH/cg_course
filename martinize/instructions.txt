@@ -1,6 +1,7 @@
 # Add gromacs
 
 metamodule add gromacs/2025.4-cpu
+metamodule add vmd/1.9.3
 
 unset PYTHONPATH
 
