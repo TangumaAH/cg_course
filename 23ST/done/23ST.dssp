@@ -1,0 +1,106 @@
+<!DOCTYPE html SYSTEM "about:legacy-compat">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nl">
+
+<head>
+	<meta charset="UTF-8"/>
+	<meta content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0" name="viewport"/>
+
+	<meta content="default-src 'self' 'unsafe-inline'; child-src 'none'; img-src 'self' data:;" http-equiv="Content-Security-Policy"/>
+
+	<title>DSSP</title>
+
+	<script src="/dssp/scripts/index.js"></script>
+	<script></script>
+
+	<link rel="stylesheet" href="/dssp/css/index.css"/>
+
+	<!-- favicon stuff -->
+	<link href="/images/favicon/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+	<link href="/images/favicon/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+	<link href="/images/favicon/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+	<link href="/images/favicon/manifest.json" rel="manifest"/>
+	<link color="#5bbad5" href="/images/favicon/safari-pinned-tab.svg" rel="mask-icon"/>
+	<meta content="#ffffff" name="theme-color"/>
+</head>
+
+<body class="site">
+	<header class="d-flex">
+		<a href="https://pdb-redo.eu/dssp"><img src="/dssp/images/dssp-logo.svg"/></a>
+		<div>
+			<div class="my-overflow">
+
+				<nav class="first">
+					<a href="http://www.nki.nl" target="_BLANK">NKI Research</a> |
+<!--					<a href="http://www.nki.nl/divisions/biochemistry/" title="BioChemistry Homepage"
+						target="_BLANK">Biochemistry</a>
+					|-->
+					<a href="https://www.nki.nl/research/research-groups/anastassis-tassos-perrakis/" target="_BLANK">Perrakis
+						group</a>
+				</nav>
+			</div>
+			<nav class="navbar navbar-expand-md bg-nav-secondary navbar-light second">
+
+				<button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbarSupportedContent" data-bs-toggle="collapse" type="button">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+
+				<div class="collapse navbar-collapse" id="navbarSupportedContent">
+					<ul class="navbar-nav mr-auto">
+
+						<li class="nav-item">
+							<a class="nav-link active" href="https://pdb-redo.eu/dssp">Home</a>
+						</li>
+
+						<li class="nav-item dropdown">
+							<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" id="navbarDropdown2" role="button">
+								Tools
+							</a>
+
+							<ul aria-labelledby="navbarDropdown2" class="dropdown-menu m-0">
+								<li><a class="dropdown-item" href="https://alphafill.eu">AlphaFill</a></li>
+								<li><a class="dropdown-item" href="https://pdb-redo.eu">PDB-REDO</a></li>
+								<li><a class="dropdown-item" href="https://pdb-redo.eu/tortoize">Tortoize</a></li>
+								<li><a class="dropdown-item" href="https://ccd.rhpc.nki.nl/">CCD</a></li>
+								<li><a class="dropdown-item" href="https://pdb-redo.eu/archive">Archive</a></li>
+								<li><a class="dropdown-item" href="https://lahma.pdb-redo.eu/">Lahma</a></li>
+							</ul>
+						</li>
+
+						<li class="nav-item">
+							<a class="nav-link" href="/dssp/about">About</a>
+						</li>
+
+						<li class="nav-item">
+							<a class="nav-link" href="/dssp/download">Download</a>
+						</li>
+
+						<li class="nav-item">
+							<a class="nav-link" href="/dssp/license">License</a>
+						</li>
+
+
+					</ul>
+				</div>
+			</nav>
+		</div>
+	</header>
+
+	<div class="container site-content">
+
+		<article>
+			<h3>Not found</h3>
+
+			<p>The entry <em>23st</em> was not found. The reason may be that there was no
+				PDB entry with that ID, or that is hasn't been processed yet.
+			</p>
+		</article>
+
+	</div>
+
+	<footer>Maarten L. Hekkelman, Anastassis Perrakis &amp; Robbie P. Joosten
+Department of Biochemistry, B8
+Plesmanlaan 121, 1066CX Amsterdam
+Tel: +31 20 512 1951</footer>
+</body>
+
+</html>
