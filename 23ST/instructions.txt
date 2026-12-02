@@ -9,6 +9,9 @@ SS=$(python3.10 -c "import mdtraj as md; t = md.load('../23ST.pdb'); print(''.jo
 
 martinize2 -f ../23ST.pdb -o topol.top -x cg_23ST.pdb -ff martini3001 -ss "$SS" -elastic -ef 700.0 -el 0.5 -eu 0.9 -ea 0 -ep 0 -eunit all -merge all
 
+# check the difference!
+grep 'ATOM' cg_23ST.pdb | wc -l
+grep 'ATOM' ../23ST.pdb | wc -l
 
 # more information
 PDB DOI: https://doi.org/10.2210/pdb23ST/pdb
