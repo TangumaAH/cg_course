@@ -6,11 +6,17 @@ conda install -c stansfeld_rg cg2at -y
 
 cg2at -h
 
+# Include a different gromacs version
+module add gromacs:2021.4-plumed
 
 # backmap from martini_2-2_charmm36 to charmm36-jul2020-updated
 
 cg2at -c ../equilibrated.gro -a ../opi1.pdb
 
+# choose the next options:
+10
+2
+2
 
 # Check directories
 

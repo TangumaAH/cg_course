@@ -2,7 +2,7 @@
 pip install mdtraj
 
 # extract secondary structure
-SS=$(python -c "import mdtraj as md; t = md.load('../23ST.pdb'); print(''.join(md.compute_dssp(t, simplified=False)[0]).replace(' ', 'C'))")
+SS=$(python3.10 -c "import mdtraj as md; t = md.load('../23ST.pdb'); print(''.join(md.compute_dssp(t, simplified=False)[0]).replace(' ', 'C'))")
 
 
 # martinize2
