@@ -9,7 +9,7 @@ unset PYTHONPATH
 
 # Install vermouth
 
-conda create --name summer python=3.12 -y
+conda create --name summer python=3.10 -y
 
 conda activate summer
 
